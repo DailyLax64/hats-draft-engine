@@ -408,7 +408,7 @@
     "name": "Daniel Jones",
     "pos": "QB",
     "team": "ATL",
-    "depth": "QB2",
+    "depth": "QB1",
     "passYds": 3150,
     "passTd": 17,
     "int": 10,
@@ -2703,7 +2703,7 @@
     "name": "Rashod Bateman",
     "pos": "WR",
     "team": "BAL",
-    "depth": "WR9",
+    "depth": "WR8",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -2838,7 +2838,7 @@
     "name": "K.J. Osborn",
     "pos": "WR",
     "team": "TEN",
-    "depth": "WR5",
+    "depth": "WR4",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -3559,7 +3559,7 @@
     "name": "Justin Tucker",
     "pos": "K",
     "team": "KC",
-    "depth": "K2",
+    "depth": "K1",
     "fgYds": 1320,
     "pat": 42
   },
@@ -3963,16 +3963,16 @@
     "name": "Ameer Abdullah",
     "pos": "RB",
     "team": "JAX",
-    "depth": "RB3",
+    "depth": "RB2",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
-    "rushYds": 300,
-    "rushTd": 2,
-    "rec": 15,
-    "recYds": 100,
-    "recTd": 0,
-    "fum": 0
+    "rushYds": 550,
+    "rushTd": 4,
+    "rec": 25,
+    "recYds": 180,
+    "recTd": 1,
+    "fum": 1
   },
   {
     "name": "Noah Gray",
@@ -4063,21 +4063,6 @@
     "recYds": 180,
     "recTd": 1,
     "fum": 1
-  },
-  {
-    "name": "CJ Williams",
-    "pos": "WR",
-    "team": "JAX",
-    "depth": "WR4",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 0,
-    "rushTd": 0,
-    "rec": 30,
-    "recYds": 380,
-    "recTd": 2,
-    "fum": 0
   },
   {
     "name": "CJ Daniels",
@@ -5062,21 +5047,6 @@
     "rec": 35,
     "recYds": 380,
     "recTd": 3,
-    "fum": 1
-  },
-  {
-    "name": "Chris Rodriguez Jr.",
-    "pos": "RB",
-    "team": "JAX",
-    "depth": "RB2",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 550,
-    "rushTd": 4,
-    "rec": 25,
-    "recYds": 180,
-    "recTd": 1,
     "fum": 1
   },
   {
@@ -6855,21 +6825,6 @@
     "fum": 1
   },
   {
-    "name": "Jalen Cropper",
-    "pos": "WR",
-    "team": "NO",
-    "depth": "WR4",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 0,
-    "rushTd": 0,
-    "rec": 30,
-    "recYds": 380,
-    "recTd": 2,
-    "fum": 0
-  },
-  {
     "name": "Matt Hibner",
     "pos": "TE",
     "team": "BAL",
@@ -6958,6 +6913,21 @@
     "recYds": 550,
     "recTd": 3,
     "fum": 1
+  },
+  {
+    "name": "J.K. Dobbins",
+    "pos": "RB",
+    "team": "JAX",
+    "depth": "RB3",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 300,
+    "rushTd": 2,
+    "rec": 15,
+    "recYds": 100,
+    "recTd": 0,
+    "fum": 0
   },
   {
     "name": "Colby Parkinson",
